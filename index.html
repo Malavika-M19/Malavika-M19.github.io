@@ -112,7 +112,12 @@
 
     @media (min-width: 850px) {
       .hero-split-container {
-        grid-template-columns: 1.1fr 1fr;
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+
+      .profile-dark-card {
+        margin-left: auto;
+        width: 95%;
       }
     }
 
@@ -344,6 +349,79 @@
       font-weight: bold;
     }
 
+    /* Light Mode Project Card Accordion Component */
+    .project-accordion-item {
+      background-color: #ffffff;
+      border: 1px solid var(--card-border);
+      border-radius: 6px;
+      margin-top: 0.75rem;
+      margin-bottom: 0.75rem;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .project-accordion-item[open] {
+      border-color: var(--accent-color);
+    }
+
+    .project-accordion-summary {
+      padding: 0.55rem 0.85rem;
+      font-weight: bold;
+      font-size: 0.88rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+      color: var(--text-main);
+      background-color: #ffffff;
+    }
+
+    .project-accordion-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .project-accordion-summary::after {
+      content: '▼';
+      font-size: 0.65rem;
+      color: var(--accent-color);
+      transition: transform 0.2s ease;
+    }
+
+    .project-accordion-item[open] .project-accordion-summary::after {
+      transform: rotate(180deg);
+    }
+
+    .project-accordion-content {
+      padding: 0.6rem 0.85rem 0.75rem 0.85rem;
+      border-top: 1px solid var(--card-border);
+      background-color: #f8fafc;
+    }
+
+    .project-accordion-content ul {
+      list-style-type: none;
+      padding-left: 0;
+      margin-left: 0 !important;
+      margin-bottom: 0 !important;
+    }
+
+    .project-accordion-content li {
+      position: relative;
+      padding-left: 1rem;
+      margin-bottom: 0.25rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .project-accordion-content li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--accent-color);
+      font-weight: bold;
+    }
+
     /* Section Headers */
     .section-title {
       font-size: 1.75rem;
@@ -531,7 +609,7 @@
             Every software application has a story to tell — but nobody likes a story with unexpected plot holes (a.k.a. critical bugs in production)! That's where I come in. As a Quality Assurance Engineer with over 6 years of experience, I craft bulletproof test automation frameworks, hunt down sneaky edge cases, and ensure every release is a blockbuster hit. <i>Because Quality Matters, and quality always wins!</i>
           </div>
 
-          <p>Building confidence by shipping quality products. From automating REST APIs with Postman to scaling Python-Playwright and Robot Framework suites, I make sure systems run smoother than a hot knife through butter!</p>
+          <p>Building confidence by shipping quality products. I make sure systems run smoother than a hot knife through butter!</p>
 
           <div class="cta-buttons">
             <a href="#projects" class="btn btn-primary">Explore Featured Projects</a>
@@ -563,7 +641,6 @@
                   <li>Swagger</li>
                   <li>Bruno</li>
                   <li>RequestsLibrary</li>
-                  <li>Playwright</li>
                 </ul>
               </div>
             </details>
@@ -655,7 +732,6 @@
           </div>
 
           <div class="profile-card-footer">
-            <span>📍 Nashville, TN</span>
             <a href="https://www.linkedin.com/in/malavika-maya" target="_blank">LinkedIn ↗</a>
           </div>
         </div>
@@ -761,17 +837,45 @@
           <div>
             <h3>Chimera Inventory Automation</h3>
             <div class="subtitle">Tata Elxsi</div>
-            <p>A web portal to facilitate telco cloud migration. The application was deployed as microservices in AWS.Worked at all SDLC and STLC phases to ensure quality.This is where I first developed test startegy, and built test automation framework from scratch.</p>
+            <p>A web portal to facilitate telco cloud migration. The application was deployed as microservices in AWS.Worked at all SDLC and STLC phases to ensure quality.This is where I first developed test strategy, and built test automation framework from scratch.</p>
+            
+            <!-- Manual Testing Dropdown -->
+            <details class="project-accordion-item">
+              <summary class="project-accordion-summary">📋 Manual Testing</summary>
+              <div class="project-accordion-content">
+                <ul>
+                  <li>Test Strategy Development</li>
+                  <li>Test Planning</li>
+                  <li>Testcase Design</li>
+                  <li>End to End testing</li>
+                  <li>DB validations</li>
+                  <li>Functional Testing</li>
+                  <li>Performance Testing</li>
+                  <li>UI Testing</li>
+                  <li>API Testing</li>
+                </ul>
+              </div>
+            </details>
+			<!-- Test Automation Dropdown -->
+            <details class="project-accordion-item">
+              <summary class="project-accordion-summary">🤖 Test Automation</summary>
+              <div class="project-accordion-content">
+                <ul>
+                  <li>Robot Framework</li>
+                  <li>Playwright</li>
+                  <li>Python</li>
+				  <li>UI Automation</li>
+				  <li>API Automation</li>
+                  <li>GitHub</li>
+                </ul>
+              </div>
+            </details>
           </div>
           <div class="skills-container">
-            <span class="badge">Robot Framework</span>
-			<span class="badge">Playwright</span>
-			<span class="badge">Python</span>
-            <span class="badge">Docker</span>
+            <span class="badge">Telco Cloud</span>
+			<span class="badge">5G</span>
             <span class="badge">AWS</span>
             <span class="badge">MySQL</span>
-            <span class="badge">Swagger</span>
-            <span class="badge">Bruno</span>
           </div>
         </div>
 
@@ -779,15 +883,41 @@
           <div>
             <h3>Sky DNE</h3>
             <div class="subtitle">Tata Elxsi (Award-Winning Project)</div>
-            <p>Digital Network Enabler; automating network transformations. I worked as a QA to support end to end project delivery. Tested configuration in cisco\nokia\huwaei routers. </p>
+            <p>Digital Network Enabler; automating network transformations. I worked in 5 usecases of this project, including automated router configuration change, OS upgrade, bng failover, overlay establishment. I worked as a QA to support end to end project delivery. Tested configuration in cisco\nokia\huwaei routers. </p>
+            
+            <!-- Manual Testing Dropdown -->
+            <details class="project-accordion-item">
+              <summary class="project-accordion-summary">📋 Manual Testing</summary>
+              <div class="project-accordion-content">
+                <ul>
+                  <li>Test Planning</li>
+                  <li>Testcase Design</li>
+                  <li>End to End testing</li>
+                  <li>DB validations</li>
+                  <li>Functional Testing</li>
+                  <li>UI Testing</li>
+                  <li>API Testing</li>
+                </ul>
+              </div>
+            </details>
+			<!-- Test Automation Dropdown -->
+            <details class="project-accordion-item">
+              <summary class="project-accordion-summary">🤖 Test Automation</summary>
+              <div class="project-accordion-content">
+                <ul>
+                  <li>Robot Framework</li>
+                  <li>Python</li>
+				  <li>API Automation</li>
+                  <li>GitLab</li>
+                </ul>
+              </div>
+            </details>
           </div>
           <div class="skills-container">
             <span class="badge">Networking</span>
             <span class="badge">Router Config</span>
-            <span class="badge">Robot Framework</span>
-            <span class="badge">Postman</span>
-            <span class="badge">Sauce Labs</span>
-            <span class="badge">Mockoon</span>
+			<span class="badge">MongoDB</span>
+			<span class="badge">Kibana</span>
           </div>
         </div>
 
@@ -830,6 +960,7 @@
           <li>Performed REST API testing with Postman, DB validations on MongoDB & MySQL, and UI/UX validation via Sauce Labs for cross-browser reliability.</li>
           <li>Accelerated test case creation and script efficiency using GitHub Copilot and custom in-house AI tools.</li>
           <li>Led customer demos, KT sessions, code reviews, sprint planning, and supported task assignments in Agile environments.</li>
+          <li>Actively collaborated with cross functional teams in an Agile development environment.</li>
         </ul>
       </div>
 
