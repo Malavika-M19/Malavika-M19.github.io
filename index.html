@@ -17,7 +17,7 @@
       --text-main: #1f2937;
       --text-muted: #4b5563;
 
-      --font-family: "Comic Sans MS", "Comic Sans", cursive, sans-serif;  
+      --font-family: "Open Sans", sans-serif;;  
     }
 
     * {
@@ -78,7 +78,7 @@
 
     /* Layout Container */
     .container {
-      max-width: 1080px;
+      max-width: 1250px;
       margin: 0 auto;
       padding: 3rem 1.5rem;
     }
@@ -475,6 +475,17 @@
       margin-bottom: 0.75rem;
     }
 
+    .project-link {
+      color: var(--accent-color);
+      font-size: 0.85rem;
+      
+      text-decoration: none;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
     .card p {
       color: var(--text-muted);
       font-size: 0.95rem;
@@ -585,6 +596,7 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Key Projects</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
 	  <li><a href="#about">About Me</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -605,11 +617,11 @@
           <p class="location-tag" style="margin-top: 0.5rem; margin-bottom: 1rem;">📍 Nashville, Tennessee • 6+ Years Experience</p>
           
           <div class="story-box">
-            <strong>👋 Hey there! Welcome to my digital workshop!</strong><br/>
-            Every software application has a story to tell — but nobody likes a story with unexpected plot holes (a.k.a. critical bugs in production)! That's where I come in. As a Quality Assurance Engineer with over 6 years of experience, I craft bulletproof test automation frameworks, hunt down sneaky edge cases, and ensure every release is a blockbuster hit. <i>Because Quality Matters, and quality always wins!</i>
+            <strong>👋 Hey there!</strong><br/>
+            Every software application has a story to tell, but nobody likes a story with unexpected plot holes! That's where I come in. As a Quality Assurance Engineer with over 6 years of experience, I ensure that my team always ships high quality products. <i>Because Quality Matters, and quality always wins!</i>
           </div>
 
-          <p>Building confidence by shipping quality products. I make sure systems run smoother than a hot knife through butter!</p>
+          <p>Building confidence by shipping quality products.</p>
 
           <div class="cta-buttons">
             <a href="#projects" class="btn btn-primary">Explore Featured Projects</a>
@@ -824,6 +836,7 @@
             <h3>Play it Right with Playwright</h3>
             <div class="subtitle">Personal / Framework Showcase</div>
             <p>A scalable UI and API test automation suite built with Python, Pytest, and Playwright utilizing Page Object Model architecture, parallel test execution, and rich reporting.</p>
+            <a href="https://github.com/Malavika-M19/playwright-python" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
           </div>
           <div class="skills-container">
             <span class="badge">Playwright</span>
@@ -944,10 +957,20 @@
       <h2 class="section-title">Work Experience</h2>
       
       <div class="card" style="margin-bottom: 1.5rem;">
+        <h3>Evaluator</h3>
+        <div class="subtitle">Mercor Intelligence | US, Remote (08/2026 – Present)</div>
+        <ul>
+          <li>Evaluate the quality of the artifacts created by AI and contribute towards AI training.</li>
+          <li>Give attention to details and penalize or reward AI on different axes</li>
+        </ul>
+      </div>
+      
+      <div class="card" style="margin-bottom: 1.5rem;">
         <h3>App Test Engineer (Volunteer)</h3>
         <div class="subtitle">Food Charity Network | Connecticut, US (06/2026 – Present)</div>
         <ul>
           <li>Driving functional, exploratory, and usability test planning for  a web platform focused on social impact.</li>
+          <li>Understand requirements and features with minimal guidance.</li>
         </ul>
       </div>
 
@@ -955,7 +978,9 @@
         <h3>Quality Assurance Engineer</h3>
         <div class="subtitle">Tata Elxsi | Bengaluru, India (01/2021 – 04/2026)</div>
         <ul>
-          <li>Owned end-to-end testing activities across telecom and networking projects, designing and building a scalable Robot Framework automation framework with Requests and Browser libraries.</li>
+          <li>Owned end-to-end testing activities across telecom and networking projects.</li>
+          <li>Designed and developed test strategy, test plan and comprehensive test cases.</li>
+          <li>Built a test automation framework from scratch using Robot framework.</li>
           <li>Proactively identified and reported 40% of total project defects in a release cycle, including complex multi-issue bugs, significantly enhancing pre-release software quality.</li>
           <li>Performed REST API testing with Postman, DB validations on MongoDB & MySQL, and UI/UX validation via Sauce Labs for cross-browser reliability.</li>
           <li>Accelerated test case creation and script efficiency using GitHub Copilot and custom in-house AI tools.</li>
@@ -976,10 +1001,9 @@
     </section>
 
     <!-- Accomplishments & Certifications Section -->
-    <section id="accomplishments">
-      <h2 class="section-title">Honors & Certifications</h2>
+    <section id="education">
+      <h2 class="section-title">Education & Certifications</h2>
 	  
-	  <h3 style="margin-bottom: 1rem; font-size: 1.15rem;">🎓 Certifications & Education</h3>
       <ul class="cert-list">
         <li class="cert-item">
           <div>
@@ -1057,7 +1081,7 @@
           Interested in collaboration, discussing test automation, or scaling system quality?
         </p>
         <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">
-          Whether it's Playwright, Robot Framework, API testing, or AI in QA — my inbox is always open!
+          Whether it's Playwright, Robot Framework, API testing, or AI in QA, my inbox is always open!
         </p>
         <div class="cta-buttons" style="justify-content: center;">
           <a href="mailto:malavikanarayanlal@gmail.com" class="btn btn-primary">📧 Email Malavika</a>
